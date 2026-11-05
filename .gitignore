@@ -1,0 +1,40 @@
+# Environment and credential files
+.env
+.env.*
+**/.env
+**/.env.*
+.user.ini
+**/*credentials*
+**/*secrets*
+/templates/inc/functions/database.local.php
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Database exports and dumps; keep only the reviewed module schema proposal
+*.sql
+!LIVRAISON_DATABASE_CHANGES.sql
+
+# Uploaded customer documents and generated temporary files
+/uploads/**
+/templates/inc/page/temp/**
+
+# Logs, caches, and temporary files
+error_log
+**/error_log
+*.log
+**/logs/**
+!templates/inc/logs/.htaccess
+!templates/inc/logs/web.config
+*.tmp
+*.temp
+*.cache
+*.bak
+*.old
+*.orig
+*.swp
+*~
+__pycache__/
+Thumbs.db
+.DS_Store
